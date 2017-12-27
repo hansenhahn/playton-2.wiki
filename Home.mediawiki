@@ -1,0 +1,55 @@
+Welcome to the playton-2 wiki!
+
+=Progresso da Tradução=
+
+{| class="wikitable"
+! Arquivo
+! Tradução
+! Revisão
+! Descrição
+! Comentários
+|-
+|colspan="5"|event
+|-
+|ev10.txt||100%||1||Diálogos principais do capítulo Prólogo||
+|-
+|ev11.txt||100%||1||Diálogos principais do capítulo 1||
+|-
+|ev12.txt||0%||0||?||
+|-
+|ev13.txt||90%||0||?||
+|-
+|ev14.txt||0%||0||?||
+|-
+|ev15.txt||0%||0||?||
+|-
+|ev16.txt||0%||0||?||
+|-
+|ev17.txt||0%||0||?||
+|-
+|ev18.txt||0%||0||?||
+|-
+|ev19.txt||0%||0||?||
+|-
+|ev20.txt||100%||1||Diálogos secundários do capítulo Prólogo||
+|-
+|ev21.txt||25%||0||Diálogos secundários do capítulo 1||
+|-
+|ev22.txt||0%||0||?||
+|-
+|ev23.txt||90%||0||?||
+|-
+|ev24a.txt||0%||0||?||
+|-
+|ev24b.txt||0%||0||?||
+|-
+|ev24c.txt||0%||0||?||
+|-
+|ev25.txt||0%||0||?||
+|-
+|ev26.txt||0%||0||?||
+|-
+|ev27.txt||0%||0||?||
+|-
+|ev30.txt||0%||0||?||
+|}
