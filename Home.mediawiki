@@ -1,9 +1,10 @@
 =Equipe=
 
-Coordenador: DiegoHH (Hansen)
-ROMHacking e Programação: DiegoHH
-Textos: DiegoHH
-Imagens: DiegoHH, Solid One
+* Coordenador: DiegoHH (Hansen)
+* ROMHacking e Programação: DiegoHH
+* Textos: DiegoHH
+* Imagens: DiegoHH, Solid One
+* Colaboração: 
 
 =Tradução dos Textos=
 ==Progresso==
