@@ -52,4 +52,24 @@ Welcome to the playton-2 wiki!
 |ev27.txt||0%||0||?||
 |-
 |ev30.txt||0%||0||?||
+|-
+|colspan="5"|nazo
+|-
+|jiten.txt||0%||0||?||
+|-
+|nazo1.txt||0%||0||?||
+|-
+|nazo2.txt||0%||0||?||
+|-
+|nazo3.txt||0%||0||?||
+|-
 |}
+
+=Edição dos Enigmas=
+
+Para facilitar a tradução dos enigmas, os três grandes arquivos (nazo1, nazo2, nazo3) foram divididos em um enigma por arquivo e disponibilizados no Google Drive.
+
+https://drive.google.com/drive/u/1/folders/1uJYoMqtOHJmbK8cf5jsVLj-IJUbrww6f
+
+Para traduzir um enigma (necessário permissão), seguir a instrução abaixo. Isso é necessário uma vez que o Google Docs não permite salvar arquivos de texto puro. Após carregado o Drive Notepad, dar permissão para acessar a conta do Google. PAra salvar, teclar Ctrl+S.
+[[https://i.imgur.com/BjMVGOy.png]]
