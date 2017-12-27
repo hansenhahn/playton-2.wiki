@@ -65,12 +65,20 @@ Welcome to the playton-2 wiki!
 |-
 |tobj.txt||0%||0||?||
 |-
+|colspan="5"|txt
+|-
+|txt.txt||0%||0||?||
+|-
+|txt2.txt||0%||0||?||
+|-
 |}
+
+Há textos na pasta rc, mas não foram extraídos para arquivos txt.
 
 =Tradução das Imagens=
 
-* Sprites (ani) - 98% (faltam apenas os textos do Luke)
-* Backgrounds (bg) - 95% (faltam os tutoriais dos minigames Hamster, Chá, Câmera e Foto)
+* Sprites (ani) - 98% (faltam apenas parte dos textos do Luke)
+* Backgrounds (bg) - 95% (faltam os tutoriais dos minigames Hamster, Chá, Câmera e Foto - necessário tirar um printscreen da tela do jogo para usar na edição)
 
 =Edição dos Enigmas=
 
@@ -82,3 +90,11 @@ Para traduzir um enigma (necessário permissão), seguir a instrução abaixo. I
 [[https://i.imgur.com/BjMVGOy.png]]
 
 [[https://i.imgur.com/92vAdCA.png]]
+
+=Tabela de Equivalências=
+
+WIP
+
+=Referências=
+
+http://professorlayton2walkthrough.blogspot.com.br
