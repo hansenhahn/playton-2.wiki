@@ -1,7 +1,7 @@
 Welcome to the playton-2 wiki!
 
-=Progresso da Tradução=
-
+=Tradução dos Textos=
+==Progresso==
 {| class="wikitable"
 ! Arquivo
 ! Tradução
@@ -49,8 +49,6 @@ Welcome to the playton-2 wiki!
 |-
 |ev26.txt||0%||0||?||
 |-
-|ev27.txt||0%||0||?||
-|-
 |ev30.txt||0%||0||?||
 |-
 |colspan="5"|nazo
@@ -63,7 +61,16 @@ Welcome to the playton-2 wiki!
 |-
 |nazo3.txt||0%||0||?||
 |-
+|colspan="5"|place
+|-
+|tobj.txt||0%||0||?||
+|-
 |}
+
+=Tradução das Imagens=
+
+* Sprites (ani) - 98% (faltam apenas os textos do Luke)
+* Backgrounds (bg) - 95% (faltam os tutoriais dos minigames Hamster, Chá, Câmera e Foto)
 
 =Edição dos Enigmas=
 
@@ -71,5 +78,7 @@ Para facilitar a tradução dos enigmas, os três grandes arquivos (nazo1, nazo2
 
 https://drive.google.com/drive/u/1/folders/1uJYoMqtOHJmbK8cf5jsVLj-IJUbrww6f
 
-Para traduzir um enigma (necessário permissão), seguir a instrução abaixo. Isso é necessário uma vez que o Google Docs não permite salvar arquivos de texto puro. Após carregado o Drive Notepad, dar permissão para acessar a conta do Google. PAra salvar, teclar Ctrl+S.
+Para traduzir um enigma (necessário permissão), seguir a instrução abaixo. Isso é necessário uma vez que o Google Docs não permite salvar arquivos de texto puro. Após carregado o Drive Notepad, dar permissão para acessar a conta do Google. Para salvar, teclar Ctrl+S.
 [[https://i.imgur.com/BjMVGOy.png]]
+
+[[https://i.imgur.com/92vAdCA.png]]
