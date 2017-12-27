@@ -1,4 +1,9 @@
-Welcome to the playton-2 wiki!
+=Equipe=
+
+Coordenador: DiegoHH (Hansen)
+ROMHacking e Programação: DiegoHH
+Textos: DiegoHH
+Imagens: DiegoHH, Solid One
 
 =Tradução dos Textos=
 ==Progresso==
