@@ -39,7 +39,7 @@
 |-
 |ev20.txt||100%||1||Diálogos secundários do capítulo Prólogo||
 |-
-|ev21.txt||25%||0||Diálogos secundários do capítulo 1||
+|ev21.txt||100%||0||Diálogos secundários do capítulo 1||
 |-
 |ev22.txt||0%||0||?||
 |-
