@@ -39,7 +39,7 @@ Cada fala do jogo possui uma TagID que corresponde a um personagem, conforme tab
 |-
 |00000017||Clabber||[[https://i.imgur.com/5k45Iro.png]]
 |-
-|00000018||Cattle||||
+|00000018||Cattle||[[https://i.imgur.com/vSfmEWf.png]]
 |-
 |00000019||Romie||[[https://i.imgur.com/ou6jbTC.png]]
 |-
