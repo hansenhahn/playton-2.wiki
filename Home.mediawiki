@@ -41,7 +41,7 @@
 |-
 |ev21.txt||100%||0||Diálogos secundários do capítulo 1||
 |-
-|ev22.txt||0%||0||?||
+|ev22.txt||0%||0||Diálogos secundários do capítulo 2||Em andamento - Solid One
 |-
 |ev23.txt||90%||0||?||
 |-
@@ -53,7 +53,7 @@
 |-
 |ev25.txt||0%||0||?||
 |-
-|ev26.txt||0%||0||?||
+|ev26.txt||100%||0||?||Traduzido pelo Steve Doido
 |-
 |ev30.txt||0%||0||?||
 |-
