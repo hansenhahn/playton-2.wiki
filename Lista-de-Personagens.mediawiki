@@ -1,4 +1,17 @@
-Cada fala do jogo possui uma TagID que corresponde a um personagem, conforme tabela abaixo.
+Cada fala do jogo possui uma TagID que corresponde a um personagem. Por exemplo:
+<pre>
+[t14_250_300.gds]
+<01:00000006><03:5>NONE<03:5>NONE<01:00000001><03:160>Oho, am I to understand there's a
+clue to be found in that photo?<W>
+!------------------------------!
+Hmph, very well. If it'll help solve
+the case I'll be happy to...<W>
+!------------------------------!
+...What the devil?!
+!******************************!
+</pre>
+
+A tag <nowiki><01:XXXXXXXX></nowiki> informa que um personagem irá falar. Na sequência, aparece a TagId desse personagem. No exemplo acima, 00000006 refere-se ao Inspetor Chelmey. As TagId com o respectivo personagem, podem ser consultadas na tabela abaixo.
 
 {| class="wikitable"
 ! TagID
