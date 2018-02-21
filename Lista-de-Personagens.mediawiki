@@ -1,4 +1,4 @@
-Cada fala do jogo possui uma TagID que corresponde a um personagem. Por exemplo:
+Cada fala do jogo possui uma TagID (em hex) que corresponde a um personagem. Por exemplo:
 <pre>
 [t14_250_300.gds]
 <01:00000006><03:5>NONE<03:5>NONE<01:00000001><03:160>Oho, am I to understand there's a
