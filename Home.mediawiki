@@ -17,15 +17,15 @@
 |-
 |colspan="5"|event
 |-
-|ev10.txt||100%||1||Diálogos principais do capítulo Prólogo||
+|ev10.txt||100%||1||Diálogos principais do capítulo Prólogo||Traduzido por DiegoHH
 |-
-|ev11.txt||100%||1||Diálogos principais do capítulo 1||
+|ev11.txt||100%||1||Diálogos principais do capítulo 1||Traduzido por DiegoHH
 |-
 |ev12.txt||100%||0||Diálogos principais do capítulo 2||Merge tradução Solid One e Steve_Doido
 |-
-|ev13.txt||90%||0||Diálogos principais do capítulo 3||Faltaram as quebras de linha
+|ev13.txt||90%||0||Diálogos principais do capítulo 3||Traduzido por DiegoHH; Faltaram as quebras de linha
 |-
-|ev14.txt||5%||0||Diálogos principais do capítulo 4||Em andamento - DiegoHH
+|ev14.txt||30%||0||Diálogos principais do capítulo 4||Em andamento - DiegoHH
 |-
 |ev15.txt||0%||0||?||
 |-
@@ -37,21 +37,21 @@
 |-
 |ev19.txt||0%||0||?||
 |-
-|ev20.txt||100%||1||Diálogos secundários do capítulo Prólogo||
+|ev20.txt||100%||1||Diálogos secundários do capítulo Prólogo||Traduzido por DiegoHH
 |-
-|ev21.txt||100%||0||Diálogos secundários do capítulo 1||
+|ev21.txt||100%||0||Diálogos secundários do capítulo 1||Traduzido por DiegoHH
 |-
-|ev22.txt||10%||0||Diálogos secundários do capítulo 2||Em andamento - Solid One
+|ev22.txt||100%||0||Diálogos secundários do capítulo 2||Traduzido por Solid One
 |-
-|ev23.txt||100%||0||Diálogo secundários do capítulo 3||Traduzido pelo Steve Doido
+|ev23.txt||100%||0||Diálogo secundários do capítulo 3||Traduzido por Steve Doido
 |-
-|ev24a.txt||0%||0||?||
+|ev24a.txt||0%||0||?||Em andamento - Sahgo
 |-
-|ev24b.txt||0%||0||?||
+|ev24b.txt||0%||0||?||Em andamento - Solid One
 |-
-|ev24c.txt||0%||0||?||
+|ev24c.txt||0%||0||?||Traduzido por Steve Doido
 |-
-|ev25.txt||0%||0||?||
+|ev25.txt||0%||0||?||Em andamento - Magalicia
 |-
 |ev26.txt||100%||0||?||Traduzido pelo Steve Doido
 |-
