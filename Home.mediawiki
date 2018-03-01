@@ -2,9 +2,9 @@
 
 * Coordenador: DiegoHH (Hansen)
 * ROMHacking e Programação: DiegoHH
-* Textos: DiegoHH
+* Textos: DiegoHH, Solid One, Steve_Doido, Sahgo, 
 * Imagens: DiegoHH, Solid One
-* Colaboração: 
+* Colaboração: Gamerulez
 
 =Tradução dos Textos=
 ==Progresso==
@@ -27,7 +27,7 @@
 |-
 |ev14.txt||30%||0||Diálogos principais do capítulo 4||Em andamento - DiegoHH
 |-
-|ev15.txt||0%||0||?||
+|ev15.txt||0%||0||?||Em andamento - Sahgo
 |-
 |ev16.txt||0%||0||?||
 |-
