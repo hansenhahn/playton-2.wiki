@@ -45,7 +45,7 @@
 |-
 |ev23.txt||100%||0||Diálogo secundários do capítulo 3||Traduzido por Steve Doido
 |-
-|ev24a.txt||0%||0||?||Em andamento - Sahgo
+|ev24a.txt||100%||0||?||Traduzido por Sahgo
 |-
 |ev24b.txt||0%||0||?||Em andamento - Solid One
 |-
