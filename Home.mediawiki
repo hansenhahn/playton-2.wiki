@@ -47,7 +47,7 @@
 |-
 |ev24a.txt||100%||0||?||Traduzido por Sahgo
 |-
-|ev24b.txt||0%||0||?||Em andamento - Solid One
+|ev24b.txt||100%||0||?||Traduzido por Solid One
 |-
 |ev24c.txt||100%||0||?||Traduzido por Steve Doido
 |-
@@ -55,13 +55,13 @@
 |-
 |ev26.txt||100%||0||?||Traduzido por Steve Doido
 |-
-|ev30.txt||0%||0||?||
+|ev30.txt||25%||0||?||Em andamento - Solid One
 |-
 |colspan="5"|nazo
 |-
 |jiten.txt||0%||0||?||
 |-
-|nazo1.txt||0%||0||?||Em andamento - Shagohod (Google Drive)
+|nazo1.txt||50%||0||?||Em andamento - Shagohod (Google Drive)
 |-
 |nazo2.txt||0%||0||?||
 |-
