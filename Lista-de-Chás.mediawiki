@@ -1,0 +1,25 @@
+=Ingredientes=
+
+{| class="wikitable"
+! Ingrediente (UK)
+! Ingrediente (BR)
+! Efeito
+|-
+|Oasis Leaf||Folha de Oásis||Refrescante
+|-
+|Brisk Berry||Fruta Vigorosa||Doce
+|-
+|Citronia Seed||Semente Cítrica||Azedo
+|-
+|Dream Fluff||Flor de Sonho||Suave
+|-
+|Joy Root Clover||Raiz de Trevo||Terroso
+|-
+|Tonic Flower||Flor Tônica||Amargo
+|-
+|Peppercherry||Pimenta Cereja||Forte
+|-
+|Cinder Horse||Capim Seco||Defumado
+|}
+
+=Chás=
