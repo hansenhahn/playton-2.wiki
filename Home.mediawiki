@@ -23,13 +23,13 @@
 |-
 |ev12.txt||100%||0||Diálogos principais do capítulo 2||Merge tradução Solid One e Steve_Doido
 |-
-|ev13.txt||90%||0||Diálogos principais do capítulo 3||Traduzido por DiegoHH; Faltaram as quebras de linha
+|ev13.txt||100%||0||Diálogos principais do capítulo 3||Traduzido por DiegoHH
 |-
-|ev14.txt||30%||0||Diálogos principais do capítulo 4||Em andamento - DiegoHH
+|ev14.txt||50%||0||Diálogos principais do capítulo 4||Em andamento - DiegoHH
 |-
-|ev15.txt||0%||0||?||Em andamento - Sahgo
+|ev15.txt||100%||0||?||Traduzido por Sahgo
 |-
-|ev16.txt||0%||0||?||
+|ev16.txt||0%||0||?||Em andamento - Sahgo
 |-
 |ev17.txt||0%||0||?||
 |-
