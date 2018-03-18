@@ -29,7 +29,7 @@
 |-
 |ev15.txt||100%||0||?||Traduzido por Sahgo
 |-
-|ev16.txt||0%||0||?||Em andamento - Sahgo
+|ev16.txt||100%||0||?||Traduzido por Sahgo
 |-
 |ev17.txt||0%||0||?||
 |-
