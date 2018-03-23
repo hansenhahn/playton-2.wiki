@@ -63,9 +63,9 @@
 |-
 |nazo1.txt||50%||0||?||Em andamento - Shagohod (Google Drive)
 |-
-|nazo2.txt||0%||0||?||
+|nazo2.txt||0%||0||?||Em andamento - Gamerulez
 |-
-|nazo3.txt||0%||0||?||
+|nazo3.txt||0%||0||?||Em andamento - Magalicia
 |-
 |colspan="5"|place
 |-
