@@ -25,17 +25,17 @@
 |-
 |ev13.txt||100%||0||Diálogos principais do capítulo 3||Traduzido por DiegoHH
 |-
-|ev14.txt||50%||0||Diálogos principais do capítulo 4||Em andamento - DiegoHH
+|ev14.txt||100%||0||Diálogos principais do capítulo 4||Traduzido por DiegoHH e Sahgo
 |-
 |ev15.txt||100%||0||?||Traduzido por Sahgo
 |-
 |ev16.txt||100%||0||?||Traduzido por Sahgo
 |-
-|ev17.txt||0%||0||?||
+|ev17.txt||0%||0||?||Em andamento - Steve Doido
 |-
 |ev18.txt||0%||0||?||
 |-
-|ev19.txt||0%||0||?||
+|ev19.txt||100%||0||?||Ignorar
 |-
 |ev20.txt||100%||1||Diálogos secundários do capítulo Prólogo||Traduzido por DiegoHH
 |-
