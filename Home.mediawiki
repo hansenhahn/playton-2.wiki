@@ -17,11 +17,11 @@
 |-
 |colspan="5"|event
 |-
-|ev10.txt||100%||1||Diálogos principais do capítulo Prólogo||Traduzido por DiegoHH
+|ev10.txt||100%||2||Diálogos principais do capítulo Prólogo||Traduzido por DiegoHH
 |-
-|ev11.txt||100%||1||Diálogos principais do capítulo 1||Traduzido por DiegoHH
+|ev11.txt||100%||2||Diálogos principais do capítulo 1||Traduzido por DiegoHH
 |-
-|ev12.txt||100%||0||Diálogos principais do capítulo 2||Merge tradução Solid One e Steve_Doido
+|ev12.txt||100%||1||Diálogos principais do capítulo 2||Merge tradução Solid One e Steve_Doido
 |-
 |ev13.txt||100%||0||Diálogos principais do capítulo 3||Traduzido por DiegoHH
 |-
@@ -55,7 +55,7 @@
 |-
 |ev26.txt||100%||0||?||Traduzido por Steve Doido
 |-
-|ev30.txt||25%||0||?||Em andamento - Solid One
+|ev30.txt||100%||0||?||Traduzido por Solid One
 |-
 |colspan="5"|nazo
 |-
@@ -65,7 +65,7 @@
 |-
 |nazo2.txt||0%||0||?||Em andamento - Gamerulez
 |-
-|nazo3.txt||0%||0||?||Em andamento - Magalicia
+|nazo3.txt||15%||0||?||Em andamento - Magalicia
 |-
 |colspan="5"|place
 |-
