@@ -17,15 +17,15 @@
 |-
 |colspan="5"|event
 |-
-|ev10.txt||100%||2||Diálogos principais do capítulo Prólogo||Traduzido por DiegoHH
+|ev10.txt||100%||2||Diálogos principais do Prólogo||Traduzido por DiegoHH
 |-
-|ev11.txt||100%||2||Diálogos principais do capítulo 1||Traduzido por DiegoHH
+|ev11.txt||100%||2||Diálogos principais do Capítulo 1||Traduzido por DiegoHH
 |-
-|ev12.txt||100%||1||Diálogos principais do capítulo 2||Merge tradução Solid One e Steve_Doido
+|ev12.txt||100%||1||Diálogos principais do Capítulo 2||Merge tradução Solid One e Steve_Doido
 |-
-|ev13.txt||100%||0||Diálogos principais do capítulo 3||Traduzido por DiegoHH
+|ev13.txt||100%||1||Diálogos principais do Capítulo 3||Traduzido por DiegoHH
 |-
-|ev14.txt||100%||0||Diálogos principais do capítulo 4||Traduzido por DiegoHH e Sahgo
+|ev14.txt||100%||0||Diálogos principais do Capítulo 4||Traduzido por DiegoHH e Sahgo
 |-
 |ev15.txt||100%||0||?||Traduzido por Sahgo
 |-
