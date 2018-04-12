@@ -31,7 +31,7 @@
 |-
 |ev16.txt||100%||0||?||Traduzido por Sahgo
 |-
-|ev17.txt||100%||0||?||<erge tradução Solid One e Steve_Doido
+|ev17.txt||100%||0||?||Merge tradução Solid One e Steve_Doido
 |-
 |ev18.txt||100%||0||?||
 |-
