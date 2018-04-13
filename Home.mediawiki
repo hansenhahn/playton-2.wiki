@@ -25,7 +25,7 @@
 |-
 |ev13.txt||100%||1||Diálogos principais do Capítulo 3||Traduzido por DiegoHH
 |-
-|ev14.txt||100%||0||Diálogos principais do Capítulo 4||Traduzido por DiegoHH e Sahgo
+|ev14.txt||100%||1||Diálogos principais do Capítulo 4||Traduzido por DiegoHH e Sahgo
 |-
 |ev15.txt||100%||0||?||Traduzido por Sahgo
 |-
