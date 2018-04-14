@@ -27,7 +27,7 @@
 |-
 |ev14.txt||100%||1||Diálogos principais do Capítulo 4||Traduzido por DiegoHH e Sahgo
 |-
-|ev15.txt||100%||0||?||Traduzido por Sahgo
+|ev15.txt||100%||1||Diálogos principais do Capítulo 5||Traduzido por Sahgo
 |-
 |ev16.txt||100%||0||?||Traduzido por Sahgo
 |-
@@ -37,7 +37,7 @@
 |-
 |ev19.txt||100%||0||?||Ignorar
 |-
-|ev20.txt||100%||1||Diálogos secundários do capítulo Prólogo||Traduzido por DiegoHH
+|ev20.txt||100%||2||Diálogos secundários do capítulo Prólogo||Traduzido por DiegoHH
 |-
 |ev21.txt||100%||0||Diálogos secundários do capítulo 1||Traduzido por DiegoHH
 |-
