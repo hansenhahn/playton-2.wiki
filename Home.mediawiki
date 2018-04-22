@@ -39,11 +39,11 @@
 |-
 |ev20.txt||100%||2||Diálogos secundários do capítulo Prólogo||Traduzido por DiegoHH
 |-
-|ev21.txt||100%||0||Diálogos secundários do capítulo 1||Traduzido por DiegoHH
+|ev21.txt||100%||1||Diálogos secundários do capítulo 1||Traduzido por DiegoHH
 |-
-|ev22.txt||100%||0||Diálogos secundários do capítulo 2||Traduzido por Solid One
+|ev22.txt||100%||1||Diálogos secundários do capítulo 2||Traduzido por Solid One
 |-
-|ev23.txt||100%||0||Diálogo secundários do capítulo 3||Traduzido por Steve Doido
+|ev23.txt||100%||1||Diálogo secundários do capítulo 3||Traduzido por Steve Doido
 |-
 |ev24a.txt||100%||0||?||Traduzido por Sahgo
 |-
