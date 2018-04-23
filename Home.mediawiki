@@ -37,19 +37,19 @@
 |-
 |ev19.txt||100%||0||?||Ignorar
 |-
-|ev20.txt||100%||2||Diálogos secundários do capítulo Prólogo||Traduzido por DiegoHH
+|ev20.txt||100%||2||Diálogos secundários do Prólogo||Traduzido por DiegoHH
 |-
-|ev21.txt||100%||1||Diálogos secundários do capítulo 1||Traduzido por DiegoHH
+|ev21.txt||100%||1||Diálogos secundários do Capítulo 1||Traduzido por DiegoHH
 |-
-|ev22.txt||100%||1||Diálogos secundários do capítulo 2||Traduzido por Solid One
+|ev22.txt||100%||1||Diálogos secundários do Capítulo 2||Traduzido por Solid One
 |-
-|ev23.txt||100%||1||Diálogo secundários do capítulo 3||Traduzido por Steve Doido
+|ev23.txt||100%||1||Diálogos secundários do Capítulo 3||Traduzido por Steve Doido
+|
+|ev24a.txt||100%||0||Diálogos secundários do Capítulo 4 - Pt1||Traduzido por Sahgo
 |-
-|ev24a.txt||100%||0||?||Traduzido por Sahgo
+|ev24b.txt||100%||0||Diálogos secundários do Capítulo 4 - Pt2||Traduzido por Solid One
 |-
-|ev24b.txt||100%||0||?||Traduzido por Solid One
-|-
-|ev24c.txt||100%||0||?||Traduzido por Steve Doido
+|ev24c.txt||100%||0||Diálogos secundários do Capítulo 4 - Pt3||Traduzido por Steve Doido
 |-
 |ev25.txt||100%||0||?||Traduzido por Steve Doido
 |-
