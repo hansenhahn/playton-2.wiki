@@ -1,0 +1,388 @@
+{| class="wikitable"
+! Número
+! Inglês
+! Português
+! Traduzido
+! Revisado
+|-
+|colspan="5"|Enigmas da História
+|-
+|001||Dr Schrader's Map||.||.||.
+|-
+|002||The Doctor's Home||.||.||.
+|-
+|003||The Right Key||.||.||.
+|-
+|004||A Secure Room||.||.||.
+|-
+|005||Luke's Trunk||.||.||.
+|-
+|006||Pancake Stacks 1||.||.||.
+|-
+|007||Dining Couples||.||.||.
+|-
+|008||Luke's Big Dinner||.||.||.
+|-
+|009||Stacked Glasses||.||.||.
+|-
+|010||A Work of Art||.||.||.
+|-
+|011||Trees in the Forest||.||.||.
+|-
+|012||Clouds and Sky||.||.||.
+|-
+|013||On Your Plate||.||.||.
+|-
+|014||Red Caps||.||.||.
+|-
+|015||Who Is Tom Really?||.||.||.
+|-
+|016||Crazy Daisies||.||.||.
+|-
+|017||The Worker Ant||.||.||.
+|-
+|018||The Shoe Maze||.||.||.
+|-
+|019||The Train Ride||.||.||.
+|-
+|020||The Shoe Store Thief||.||.||.
+|-
+|021||Pass It On||.||.||.
+|-
+|022||Taking Out the Trash||.||.||.
+|-
+|023||Pitchers and Poison||.||.||.
+|-
+|024||A Strip of Paper||.||.||.
+|-
+|025||Surviving in the Wild||.||.||.
+|-
+|026||Train Swap||.||.||.
+|-
+|027||A Dramatic Farewell||.||.||.
+|-
+|028||The Warped Wheel||.||.||.
+|-
+|029||The Winning Arrow||.||.||.
+|-
+|030||The Secret Message (US)||.||.||.
+|-
+|030||The Wrong Date (UK)||.||.||.
+|-
+|031||Pass the Apples||.||.||.
+|-
+|032||It's a Wrap||.||.||.
+|-
+|033||Fishing Net||.||.||.
+|-
+|034||Trees on an Old Road||.||.||.
+|-
+|035||Which House Where?||.||.||.
+|-
+|036||The Trapped Bird||.||.||.
+|-
+|037||World's Best Golfer||.||.||.
+|-
+|038||Moving Day||.||.||.
+|-
+|039||A Change of Clothes||.||.||.
+|-
+|040||The Tiled Box||.||.||.
+|-
+|041||Cube Halves||.||.||.
+|-
+|042||Board Splitter 1||.||.||.
+|-
+|043||Board Splitter 2||.||.||.
+|-
+|044||Tangled Ropes||.||.||.
+|-
+|045||Baggage Claim||.||.||.
+|-
+|046||Odd Shape Out||.||.||.
+|-
+|047||The Mayoral Election||.||.||.
+|-
+|048||Who's Mr Anderson?||.||.||.
+|-
+|049||A Royal Show-off||.||.||.
+|-
+|050||Misinformootion||.||.||.
+|-
+|051||Flipped Cats||.||.||.
+|-
+|052||Hat Weather (US)||.||.||.
+|-
+|052||Hat Weather (UK)||.||.||.
+|-
+|053||Boys Club||.||.||.
+|-
+|054||Painting the Flag||.||.||.
+|-
+|055||Sammy's Necklace||.||.||.
+|-
+|056||The Door's Code||.||.||.
+|-
+|057||Smell the Roses||.||.||.
+|-
+|058||In the Tunnel||.||.||.
+|-
+|059||A Ticket to Where?||.||.||.
+|-
+|060||Plaza Puzzle||.||.||.
+|-
+|061||Where's the Hotel||.||.||.
+|-
+|062||Smell the Roses Again||.||.||.
+|-
+|063||Numbered Cards||.||.||.
+|-
+|064||Stones in a Vase||.||.||.
+|-
+|065||The Ancient Map||.||.||.
+|-
+|066||The Locked Box||.||.||.
+|-
+|067||Sammy's Work Week||.||.||.
+|-
+|068||Hat Trick||.||.||.
+|-
+|069||Copying the Menu||.||.||.
+|-
+|070||The Jeweled Necklace||.||.||.
+|-
+|071||How Old Is She?||.||.||.
+|-
+|072||Scrambled Photos||.||.||.
+|-
+|073||Can Conundrum||.||.||.
+|-
+|074||PU||.||.||.
+|-
+|075||Candy for Five||.||.||.
+|-
+|076||Top of the Tower||.||.||.
+|-
+|077||Balancing Ornaments||.||.||.
+|-
+|078||A Maze of Doors||.||.||.
+|-
+|079||The Gear Switch||.||.||.
+|-
+|080||The Elevator Switch||.||.||.
+|-
+|081||The Old Safe||.||.||.
+|-
+|082||Restarting the Lift||.||.||.
+|-
+|083||Pancake Stacks 2||.||.||.
+|-
+|084||Pancake Stacks 3||.||.||.
+|-
+|085||The Missing Shape||.||.||.
+|-
+|086||Perplexing Figures||.||.||.
+|-
+|087||Different Suits||.||.||.
+|-
+|088||The Frog's Path||.||.||.
+|-
+|089||Flower Bed Fun||.||.||.
+|-
+|090||The Unusual Fountain||.||.||.
+|-
+|091||Sharing the Wealth||.||.||.
+|-
+|092||Precious Metals||.||.||.
+|-
+|093||How Old Am I?||.||.||.
+|-
+|094||The Mystery Cube||.||.||.
+|-
+|095||Box of Books||.||.||.
+|-
+|096||A Ghostly Puzzle||.||.||.
+|-
+|097||A Starry Sky||.||.||.
+|-
+|098||Jars and Cans 1||.||.||.
+|-
+|099||Jars and Cans 2||.||.||.
+|-
+|100||A Rickety Bridge||.||.||.
+|-
+|101||Disappearing Act 1||.||.||.
+|-
+|102||Disappearing Act 2||.||.||.
+|-
+|103||Disappearing Act 3||.||.||.
+|-
+|104||Disappearing Act 4||.||.||.
+|-
+|105||Disappearing Act 5||.||.||.
+|-
+|106||The Knight's Tour 1||.||.||.
+|-
+|107||The Knight's Tour 2||.||.||.
+|-
+|108||The Knight's Tour 3||.||.||.
+|-
+|109||Walking the Dog||.||.||.
+|-
+|110||Chelmey's Route||.||.||.
+|-
+|111||How Many Turns?||.||.||.
+|-
+|112||Turn On the Light||.||.||.
+|-
+|113||A Stack of Dice||.||.||.
+|-
+|114||Fair Compensation||.||.||.
+|-
+|115||Tricky Digits||.||.||.
+|-
+|116||The Torn Photo||.||.||.
+|-
+|117||Three Couples||.||.||.
+|-
+|118||Garbage Disposal||.||.||.
+|-
+|119||The Fake Coins||.||.||.
+|-
+|120||Tug of War||.||.||.
+|-
+|121||Light the Forest 1||.||.||.
+|-
+|122||Light the Forest 2||.||.||.
+|-
+|123||Light the Forest 3||.||.||.
+|-
+|124||UFOs Spotted||.||.||.
+|-
+|125||Forest Mushrooms||.||.||.
+|-
+|126||Slippery Crossings 1||.||.||.
+|-
+|127||Slippery Crossings 2||.||.||.
+|-
+|128||Slippery Crossings 3||.||.||.
+|-
+|129||The Slobbish Mole||.||.||.
+|-
+|130||The Strange Painting||.||.||.
+|-
+|131||How to Escape?||.||.||.
+|-
+|132||Sharing Paintings||.||.||.
+|-
+|133||Grab the Key||.||.||.
+|-
+|134||Steam Power||.||.||.
+|-
+|135||The Magic Lock||.||.||.
+|-
+|136||The Hidden Door||.||.||.
+|-
+|137||One True Sword||.||.||.
+|-
+|138||The Elysian Box||.||.||.
+|-
+|139||Coast to Coast||.||.||.
+|-
+|140||One Extra Block||.||.||.
+|-
+|141||Disappearing Act 6||.||.||.
+|-
+|142||The Scholar's Life||.||.||.
+|-
+|143||Letter Calculations||.||.||.
+|-
+|144||Super Pancakes||.||.||.
+|-
+|145||500 Pearls||.||.||.
+|-
+|146||Angles in a Box||.||.||.
+|-
+|147||Sliding Labyrinth||.||.||.
+|-
+|148||Eight Cards||.||.||.
+|-
+|149||Number Cycle||.||.||.
+|-
+|150||The Knight's Tour 4||.||.||.
+|-
+|151||Colin's Score||.||.||.
+|-
+|152||The Card Tournment||.||.||.
+|-
+|153||The Diabolical Box||.||.||.
+|-
+|colspan="5"|Enigmas Semanais
+|-
+|01||Trash Days||.||.||.
+|-
+|02||Moving Tiles||.||.||.
+|-
+|03||Wrong Clocks||.||.||.
+|-
+|04||Cut and Splice||.||.||.
+|-
+|05||A Wall of Dice||.||.||.
+|-
+|06||Paper and Scissors||.||.||.
+|-
+|07||AB+B=BA||.||.||.
+|-
+|08||What Number?||.||.||.
+|-
+|09||Mouse Escape||.||.||.
+|-
+|10||Different Chickens||.||.||.
+|-
+|11||Territory War||.||.||.
+|-
+|12||A Sure Win||.||.||.
+|-
+|13||The Mobius Puzzle||.||.||.
+|-
+|14||Too Many Bridges||.||.||.
+|-
+|15||The Rotating Arrow||.||.||.
+|-
+|16||A Row of Dice||.||.||.
+|-
+|17||Mouse on the Loose||.||.||.
+|-
+|18||The Ant Takes a Walk||.||.||.
+|-
+|19||Rupert and Bill||.||.||.
+|-
+|20||The Tape's Shape||.||.||.
+|-
+|21||The Long Formula||.||.||.
+|-
+|22||How Many Gems?||.||.||.
+|-
+|23||Who's Married?||.||.||.
+|-
+|24||Miscalculation||.||.||.
+|-
+|25||Three Ladies||.||.||.
+|-
+|26||The Lion's Escape||.||.||.
+|-
+|27||Pattern Recognition||.||.||.
+|-
+|28||Suits in a Row||.||.||.
+|-
+|29||The Cleaning Robot||.||.||.
+|-
+|30||Cracking the Code||.||.||.
+|-
+|31||Crazy Dice||.||.||.
+|-
+|32||Number Tiles||.||.||.
+|-
+|33||The Bus's Route||.||.||.
+|-
+|}
