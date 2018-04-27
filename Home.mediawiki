@@ -44,7 +44,7 @@
 |ev22.txt||100%||1||Diálogos secundários do Capítulo 2||Traduzido por Solid One
 |-
 |ev23.txt||100%||1||Diálogos secundários do Capítulo 3||Traduzido por Steve Doido
-|
+|-
 |ev24a.txt||100%||0||Diálogos secundários do Capítulo 4 - Pt1||Traduzido por Sahgo
 |-
 |ev24b.txt||100%||0||Diálogos secundários do Capítulo 4 - Pt2||Traduzido por Solid One
