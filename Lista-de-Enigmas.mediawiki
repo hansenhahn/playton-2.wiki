@@ -7,17 +7,17 @@
 |-
 |colspan="5"|Enigmas da História
 |-
-|001||Dr Schrader's Map||.||.||.
+|001||Dr Schrader's Map||Mapa do Dr. Schrader||Sim||1
 |-
 |002||The Doctor's Home||.||.||.
 |-
-|003||The Right Key||.||.||.
+|003||The Right Key||Qual Chave?||Sim||1
 |-
-|004||A Secure Room||.||.||.
+|004||A Secure Room||Uma Sala Inacessível||Sim||1
 |-
-|005||Luke's Trunk||.||.||.
+|005||Luke's Trunk||A Mala do Luke||Sim||1
 |-
-|006||Pancake Stacks 1||.||.||.
+|006||Pancake Stacks 1||Pilhas de Panquecas 1||Sim||1
 |-
 |007||Dining Couples||.||.||.
 |-
@@ -27,19 +27,19 @@
 |-
 |010||A Work of Art||.||.||.
 |-
-|011||Trees in the Forest||.||.||.
+|011||Trees in the Forest||Árvores na Floresta||Sim||1
 |-
-|012||Clouds and Sky||.||.||.
+|012||Clouds and Sky||Nuvens e Céu||Sim||1
 |-
-|013||On Your Plate||.||.||.
+|013||On Your Plate||No Seu Prato||Sim||1
 |-
-|014||Red Caps||.||.||.
+|014||Red Caps||Bonés Vermelhos||Sim||1
 |-
-|015||Who Is Tom Really?||.||.||.
+|015||Who Is Tom Really?||Quem é o Tom?||Sim||1
 |-
-|016||Crazy Daisies||.||.||.
+|016||Crazy Daisies||Margaridas Malucas||Sim||1
 |-
-|017||The Worker Ant||.||.||.
+|017||The Worker Ant||A Jornada da Formiga||Sim||1
 |-
 |018||The Shoe Maze||.||.||.
 |-
