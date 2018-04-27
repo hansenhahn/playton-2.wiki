@@ -9,9 +9,9 @@
 |-
 |001||Dr Schrader's Map||Mapa do Dr. Schrader||Sim||1
 |-
-|002||The Doctor's Home||.||.||.
+|002||The Doctor's Home||Onde Mora o Doutor?||Sim||1
 |-
-|003||The Right Key||Qual Chave?||Sim||1
+|003||The Right Key||A Chave Certa||Sim||1
 |-
 |004||A Secure Room||Uma Sala Inacessível||Sim||1
 |-
