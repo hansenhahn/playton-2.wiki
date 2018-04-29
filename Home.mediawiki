@@ -69,13 +69,13 @@
 |-
 |colspan="5"|place
 |-
-|tobj.txt||0%||0||?||
+|tobj.txt||100%||1||Comentários||Traduzido por Solid One
 |-
 |colspan="5"|txt
 |-
-|txt.txt||0%||0||?||Em andamento - Solid One
+|txt.txt||0%||0||?||Em andamento - DiegoHH
 |-
-|txt2.txt||0%||0||?||
+|txt2.txt||0%||0||?||Em andamento - DiegoHH
 |-
 |}
 
