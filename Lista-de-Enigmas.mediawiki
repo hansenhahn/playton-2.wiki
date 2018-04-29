@@ -43,9 +43,9 @@
 |-
 |018||The Shoe Maze||Labirinto de Sapatos||Sim||1
 |-
-|019||The Train Ride||.||.||.
+|019||The Train Ride||A Viagem de Trem||Sim||1
 |-
-|020||The Shoe Store Thief||.||.||.
+|020||The Shoe Store Thief||A Ladra de Sapatos||Sim||1
 |-
 |021||Pass It On||.||.||.
 |-
