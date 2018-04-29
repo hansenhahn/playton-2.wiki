@@ -19,7 +19,7 @@
 |-
 |006||Pancake Stacks 1||Pilhas de Panquecas 1||Sim||1
 |-
-|007||Dining Couples||.||.||.
+|007||Dining Couples||Quatro Casais||Sim||1
 |-
 |008||Luke's Big Dinner||.||.||.
 |-
