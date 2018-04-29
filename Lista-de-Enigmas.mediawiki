@@ -41,7 +41,7 @@
 |-
 |017||The Worker Ant||A Jornada da Formiga||Sim||1
 |-
-|018||The Shoe Maze||.||.||.
+|018||The Shoe Maze||Labirinto de Sapatos||Sim||1
 |-
 |019||The Train Ride||.||.||.
 |-
