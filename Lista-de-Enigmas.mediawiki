@@ -21,7 +21,7 @@
 |-
 |007||Dining Couples||Quatro Casais||Sim||1
 |-
-|008||Luke's Big Dinner||.||.||.
+|008||Luke's Big Dinner||A Janta do Luke||Sim||1
 |-
 |009||Stacked Glasses||.||.||.
 |-
