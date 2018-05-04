@@ -35,7 +35,7 @@
 |-
 |ev18.txt||100%||0||?||Traduzido por Sahgo
 |-
-|ev19.txt||100%||0||?||Ignorar
+|ev19.txt||100%||0||Em Episódios Anteriores...||Ignorar
 |-
 |ev20.txt||100%||2||Diálogos secundários do Prólogo||Traduzido por DiegoHH
 |-
