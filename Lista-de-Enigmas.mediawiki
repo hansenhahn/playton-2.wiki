@@ -23,9 +23,9 @@
 |-
 |008||Luke's Big Dinner||A Janta do Luke||Sim||1
 |-
-|009||Stacked Glasses||.||.||.
+|009||Stacked Glasses||Copos Empilhados||Sim||1
 |-
-|010||A Work of Art||.||.||.
+|010||A Work of Art||Uma Obra de Arte||Sim||1
 |-
 |011||Trees in the Forest||Árvores na Floresta||Sim||1
 |-
