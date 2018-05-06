@@ -49,7 +49,7 @@
 |-
 |021||Pass It On||Telefone sem Fio!||Sim||1
 |-
-|022||Taking Out the Trash||.||.||.
+|022||Taking Out the Trash||Tirando o Lixo 1||Sim||1
 |-
 |023||Pitchers and Poison||.||.||.
 |-
