@@ -47,7 +47,7 @@
 |-
 |020||The Shoe Store Thief||A Ladra de Sapatos||Sim||1
 |-
-|021||Pass It On||.||.||.
+|021||Pass It On||Telefone sem Fio!||Sim||1
 |-
 |022||Taking Out the Trash||.||.||.
 |-
