@@ -51,7 +51,7 @@
 |-
 |022||Taking Out the Trash||Tirando o Lixo 1||Sim||1
 |-
-|023||Pitchers and Poison||.||.||.
+|023||Pitchers and Poison||Uma Derrota Amarga||Sim||1
 |-
 |024||A Strip of Paper||.||.||.
 |-
