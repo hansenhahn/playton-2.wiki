@@ -39,7 +39,7 @@
 |-
 |016||Crazy Daisies||Margaridas Malucas||Sim||1
 |-
-|017||The Worker Ant||A Jornada da Formiga||Sim||1
+|017||The Worker Ant||A Jornada da Formiga||Sim||2
 |-
 |018||The Shoe Maze||Labirinto de Sapatos||Sim||1
 |-
@@ -53,9 +53,9 @@
 |-
 |023||Pitchers and Poison||Uma Derrota Amarga||Sim||1
 |-
-|024||A Strip of Paper||.||.||.
+|024||A Strip of Paper||Uma Tira de Papel||Sim||1
 |-
-|025||Surviving in the Wild||.||.||.
+|025||Surviving in the Wild||Natureza Selvagem||Sim||1
 |-
 |026||Train Swap||.||.||.
 |-
