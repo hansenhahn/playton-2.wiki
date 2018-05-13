@@ -57,7 +57,7 @@
 |-
 |025||Surviving in the Wild||Natureza Selvagem||Sim||1
 |-
-|026||Train Swap||.||.||.
+|026||Train Swap||Troca de Trens||Sim||1
 |-
 |027||A Dramatic Farewell||.||.||.
 |-
