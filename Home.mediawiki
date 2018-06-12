@@ -65,7 +65,7 @@
 |-
 |nazo2.plz.txt||5%||0||Enigmas||Em andamento - Gamerulez
 |-
-|nazo3.plz.txt||15%||0||Enigmas||Em andamento - Magalicia
+|nazo3.plz.txt||100%||0||Enigmas||Traduzido por Magalicia
 |-
 |colspan="5"|place
 |-
@@ -73,24 +73,24 @@
 |-
 |colspan="5"|txt
 |-
-|txt.plz.txt||0%||0||?||Em andamento - DiegoHH
+|txt.plz.txt||100%||0||?||Traduzido por DiegoHH e Solid One
 |-
-|txt2.plz.txt||0%||0||?||Em andamento - DiegoHH
+|txt2.plz.txt||70%||0||?||Em andamento - DiegoHH
 |-
 |colspan="5"|rc
 |-
 |nz_lst.dlz.txt||12%||0||Título dos Enigmas||Em andamento - DiegoHH
 |-
-|ht_rcp.dlz.txt||0%||0||Descrição dos Chás||Traduzido por Solid One
+|ht_rcp.dlz.txt||100%||0||Descrição dos Chás||Traduzido por Solid One
 |-
 |}
 
-Há textos na pasta rc, mas não foram extraídos para arquivos txt.
+Há textos na pasta rc, mas nem todos foram extraídos para arquivos txt.
 
 =Tradução das Imagens=
 
 * Sprites (ani) - 98% (faltam apenas parte dos textos do Luke)
-* Backgrounds (bg) - 95% (faltam os tutoriais dos minigames Hamster, Chá, Câmera e Foto - necessário tirar um printscreen da tela do jogo para usar na edição)
+* Backgrounds (bg) - 97% (faltam os tutoriais dos minigames Hamster (Ok), Chá, Câmera (Ok) e Foto - necessário tirar um printscreen da tela do jogo para usar na edição)
 
 =Edição dos Enigmas=
 
