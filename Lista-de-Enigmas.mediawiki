@@ -59,7 +59,7 @@
 |-
 |026||Train Swap||Troca de Trens||Sim||1
 |-
-|027||A Dramatic Farewell||.||.||.
+|027||A Dramatic Farewell||Um Dramático Adeus||Sim||1
 |-
 |028||The Warped Wheel||.||.||.
 |-
