@@ -59,7 +59,7 @@
 |-
 |colspan="5"|nazo
 |-
-|jiten.plz.txt||0%||0||?||
+|jiten.plz.txt||50%||0||Tipo e Localização||Em andamento - DiegoHH
 |-
 |nazo1.plz.txt||66%||0||Enigmas||Em andamento - DiegoHH e Shagohod
 |-
@@ -79,7 +79,7 @@
 |-
 |colspan="5"|rc
 |-
-|nz_lst.dlz.txt||12%||0||Título dos Enigmas||Em andamento - DiegoHH
+|nz_lst.dlz.txt||22%||0||Título dos Enigmas||Em andamento - DiegoHH
 |-
 |ht_rcp.dlz.txt||100%||0||Descrição dos Chás||Traduzido por Solid One
 |-
