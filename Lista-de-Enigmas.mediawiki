@@ -61,13 +61,11 @@
 |-
 |027||A Dramatic Farewell||Um Dramático Adeus||Sim||1
 |-
-|028||The Warped Wheel||.||.||.
+|028||The Warped Wheel||A Roda Retorcida||Sim||1
 |-
-|029||The Winning Arrow||.||.||.
+|029||The Winning Arrow / Which Arrow?||A Flecha Vencedora||Sim||1
 |-
-|030||The Secret Message (US)||.||.||.
-|-
-|030||The Wrong Date (UK)||.||.||.
+|030||The Wrong Date (UK)||A Data Errada||Sim||1
 |-
 |031||Pass the Apples||.||.||.
 |-
