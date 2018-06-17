@@ -67,11 +67,11 @@
 |-
 |030||The Wrong Date (UK)||A Data Errada||Sim||1
 |-
-|031||Pass the Apples||.||.||.
+|031||Pass the Apples||Passe as Maçãs||Sim||1
 |-
-|032||It's a Wrap||.||.||.
+|032||It's a Wrap||Flores para Presente||Sim||1
 |-
-|033||Fishing Net||.||.||.
+|033||Fishing Net||Rede de Pesca||Sim||1
 |-
 |034||Trees on an Old Road||.||.||.
 |-
