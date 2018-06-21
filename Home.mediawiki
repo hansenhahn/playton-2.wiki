@@ -61,7 +61,7 @@
 |-
 |jiten.plz.txt||50%||0||Tipo e Localização||Em andamento - DiegoHH
 |-
-|nazo1.plz.txt||66%||0||Enigmas||Em andamento - DiegoHH e Shagohod
+|nazo1.plz.txt||100%||0||Enigmas||Traduzido por DiegoHH, Gamerulez, Magalicia, Solid One, Shagohod
 |-
 |nazo2.plz.txt||5%||0||Enigmas||Em andamento - Gamerulez
 |-
