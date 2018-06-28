@@ -77,7 +77,7 @@
 |-
 |035||Which House Where?||Onde Fica Cada Casa?||Sim||1
 |-
-|036||The Trapped Bird||.||.||.
+|036||The Trapped Bird||O Pássaro Aprisionado||Sim||1
 |-
 |037||World's Best Golfer||Maior Golfista do Mundo||Sim||1
 |-
