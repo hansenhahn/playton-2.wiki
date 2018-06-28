@@ -75,7 +75,7 @@
 |-
 |034||Trees on an Old Road||Árvores em uma Estrada||Sim||1
 |-
-|035||Which House Where?||.||.||.
+|035||Which House Where?||Onde Fica Cada Casa?||Sim||1
 |-
 |036||The Trapped Bird||.||.||.
 |-
