@@ -79,7 +79,7 @@
 |-
 |036||The Trapped Bird||O Pássaro Aprisionado||Sim||1
 |-
-|037||World's Best Golfer||Maior Golfista do Mundo||Sim||1
+|037||World's Best Golfer||O Maior Golfista do Mundo||Sim||1
 |-
 |038||Moving Day||.||.||.
 |-
