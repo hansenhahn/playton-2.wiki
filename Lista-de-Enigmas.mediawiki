@@ -73,13 +73,13 @@
 |-
 |033||Fishing Net||Rede de Pesca||Sim||1
 |-
-|034||Trees on an Old Road||Árvores em uma Estrada||Sim||1
+|034||Trees on an Old Road||Árvores numa Estrada||Sim||1
 |-
 |035||Which House Where?||Onde Fica Cada Casa?||Sim||1
 |-
 |036||The Trapped Bird||O Pássaro Aprisionado||Sim||1
 |-
-|037||World's Best Golfer||O Maior Golfista do Mundo||Sim||1
+|037||World's Best Golfer||O Ás do Golfe||Sim||1
 |-
 |038||Moving Day||.||.||.
 |-
