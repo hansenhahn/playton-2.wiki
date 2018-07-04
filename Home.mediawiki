@@ -17,11 +17,11 @@
 |-
 |colspan="5"|event
 |-
-|ev_t10.plz.txt||100%||2||Diálogos principais do Prólogo||Traduzido por DiegoHH
+|ev_t10.plz.txt||100%||4||Diálogos principais do Prólogo||Traduzido por DiegoHH
 |-
-|ev_t11.plz.txt||100%||2||Diálogos principais do Capítulo 1||Traduzido por DiegoHH
+|ev_t11.plz.txt||100%||4||Diálogos principais do Capítulo 1||Traduzido por DiegoHH
 |-
-|ev_t12.plz.txt||100%||1||Diálogos principais do Capítulo 2||Merge tradução Solid One e Steve_Doido
+|ev_t12.plz.txt||100%||2||Diálogos principais do Capítulo 2||Merge tradução Solid One e Steve_Doido
 |-
 |ev_t13.plz.txt||100%||1||Diálogos principais do Capítulo 3||Traduzido por DiegoHH
 |-
@@ -33,15 +33,15 @@
 |-
 |ev_t17.plz.txt||100%||0||?||Merge tradução Solid One e Steve_Doido
 |-
-|ev_t18.plz.txt||100%||0||?||Traduzido por Sahgo
+|ev_t18.plz.txt||100%||0||Nos capítulos ateriores...||Traduzido por Sahgo
 |-
-|ev_t19.plz.txt||100%||0||Em Episódios Anteriores...||Ignorar
+|ev_t19.plz.txt||100%||0||?||Ignorar
 |-
-|ev_t20.plz.txt||100%||2||Diálogos secundários do Prólogo||Traduzido por DiegoHH
+|ev_t20.plz.txt||100%||4||Diálogos secundários do Prólogo||Traduzido por DiegoHH
 |-
-|ev_t21.plz.txt||100%||1||Diálogos secundários do Capítulo 1||Traduzido por DiegoHH
+|ev_t21.plz.txt||100%||4||Diálogos secundários do Capítulo 1||Traduzido por DiegoHH
 |-
-|ev_t22.plz.txt||100%||1||Diálogos secundários do Capítulo 2||Traduzido por Solid One
+|ev_t22.plz.txt||100%||2||Diálogos secundários do Capítulo 2||Traduzido por Solid One
 |-
 |ev_t23.plz.txt||100%||1||Diálogos secundários do Capítulo 3||Traduzido por Steve Doido
 |-
@@ -63,7 +63,7 @@
 |-
 |nazo1.plz.txt||100%||0||Enigmas||Traduzido por DiegoHH, Gamerulez, Magalicia, Solid One, Shagohod
 |-
-|nazo2.plz.txt||5%||0||Enigmas||Em andamento - Gamerulez
+|nazo2.plz.txt||30%||0||Enigmas||Em andamento - Gamerulez, Marvin Dalkiri, Magalicia
 |-
 |nazo3.plz.txt||100%||0||Enigmas||Traduzido por Magalicia
 |-
@@ -83,14 +83,14 @@
 |-
 |ht_rcp.dlz.txt||100%||0||Descrição dos Chás||Traduzido por Solid One
 |-
+|hm_exp.plz.txt||100%||0||Jogo do Hamster||Traduzido por Solid One
+|-
 |}
-
-Há textos na pasta rc, mas nem todos foram extraídos para arquivos txt.
 
 =Tradução das Imagens=
 
 * Sprites (ani) - 98% (faltam apenas parte dos textos do Luke)
-* Backgrounds (bg) - 97% (faltam os tutoriais dos minigames Hamster (Ok), Chá, Câmera (Ok) e Foto - necessário tirar um printscreen da tela do jogo para usar na edição)
+* Backgrounds (bg) - 99% (faltam os tutoriais dos minigames Hamster (Ok), Chá (Ok), Câmera (Ok) e Foto - necessário tirar um printscreen da tela do jogo para usar na edição)
 
 =Edição dos Enigmas=
 
