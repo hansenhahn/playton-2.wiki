@@ -81,9 +81,9 @@
 |-
 |037||World's Best Golfer||O Ás do Golfe||Sim||1
 |-
-|038||Moving Day||.||.||.
+|038||Moving Day||Quatro Cavalos||Sim||1
 |-
-|039||A Change of Clothes||.||.||.
+|039||A Change of Clothes||A Troca de Roupas||Sim||1
 |-
 |040||The Tiled Box||.||.||.
 |-
