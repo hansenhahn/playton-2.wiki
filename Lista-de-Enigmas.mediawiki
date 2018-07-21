@@ -91,7 +91,7 @@
 |-
 |042||Board Splitter 1||Cortando a Tábua 1||Sim||1
 |-
-|043||Board Splitter 2||.||.||.
+|043||Board Splitter 2||Cortando a Tábua 2||Sim||1
 |-
 |044||Tangled Ropes||.||.||.
 |-
