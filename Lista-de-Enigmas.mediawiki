@@ -89,7 +89,7 @@
 |-
 |041||Cube Halves||Metades de um Cubo||Sim||1
 |-
-|042||Board Splitter 1||.||.||.
+|042||Board Splitter 1||Cortando a Tábua 1||Sim||1
 |-
 |043||Board Splitter 2||.||.||.
 |-
