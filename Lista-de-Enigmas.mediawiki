@@ -85,9 +85,9 @@
 |-
 |039||A Change of Clothes||A Troca de Roupas||Sim||1
 |-
-|040||The Tiled Box||.||.||.
+|040||The Tiled Box||A Caixa Decorada||Sim||1
 |-
-|041||Cube Halves||.||.||.
+|041||Cube Halves||Metades de um Cubo||Sim||1
 |-
 |042||Board Splitter 1||.||.||.
 |-
