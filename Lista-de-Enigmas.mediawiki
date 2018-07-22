@@ -93,11 +93,11 @@
 |-
 |043||Board Splitter 2||Cortando a Tábua 2||Sim||1
 |-
-|044||Tangled Ropes||.||.||.
+|044||Tangled Ropes||Elásticos Emaranhados||Sim||1
 |-
-|045||Baggage Claim||.||.||.
+|045||Baggage Claim||Buscando a Bagagem||Sim||1
 |-
-|046||Odd Shape Out||.||.||.
+|046||Odd Shape Out||Formato Estranho||Sim||1
 |-
 |047||The Mayoral Election||.||.||.
 |-
