@@ -21,7 +21,7 @@
 |-
 |ev_t11.plz.txt||100%||4||Diálogos principais do Capítulo 1||Traduzido por DiegoHH
 |-
-|ev_t12.plz.txt||100%||2||Diálogos principais do Capítulo 2||Merge tradução Solid One e Steve_Doido
+|ev_t12.plz.txt||100%||3||Diálogos principais do Capítulo 2||Merge tradução Solid One e Steve_Doido
 |-
 |ev_t13.plz.txt||100%||1||Diálogos principais do Capítulo 3||Traduzido por DiegoHH
 |-
@@ -41,7 +41,7 @@
 |-
 |ev_t21.plz.txt||100%||4||Diálogos secundários do Capítulo 1||Traduzido por DiegoHH
 |-
-|ev_t22.plz.txt||100%||2||Diálogos secundários do Capítulo 2||Traduzido por Solid One
+|ev_t22.plz.txt||100%||3||Diálogos secundários do Capítulo 2||Traduzido por Solid One
 |-
 |ev_t23.plz.txt||100%||1||Diálogos secundários do Capítulo 3||Traduzido por Steve Doido
 |-
