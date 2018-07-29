@@ -99,25 +99,23 @@
 |-
 |046||Odd Shape Out||Formato Estranho||Sim||1
 |-
-|047||The Mayoral Election||.||.||.
+|047||The Mayoral Election||Eleição para Prefeito||Sim||1
 |-
-|048||Who's Mr Anderson?||.||.||.
+|048||Who's Mr Anderson?||Cadê o Sr. Anderson?||Sim||1
 |-
-|049||A Royal Show-off||.||.||.
+|049||A Royal Show-off||Ostentação Real||Sim||1
 |-
-|050||Misinformootion||.||.||.
+|050||Misinformootion||Vacaos||Sim||1
 |-
-|051||Flipped Cats||.||.||.
+|051||Flipped Cats||Gatos Malucos||Sim||1
 |-
-|052||Hat Weather (US)||.||.||.
+|052||Hat Weather (UK)||Chapéu do Tempo||Sim||1
 |-
-|052||Hat Weather (UK)||.||.||.
+|053||Boys Club||Clube do Bolinha||Sim||1
 |-
-|053||Boys Club||.||.||.
+|054||Painting the Flag||Pintando a Bandeira||Sim||1
 |-
-|054||Painting the Flag||.||.||.
-|-
-|055||Sammy's Necklace||.||.||.
+|055||Sammy's Necklace||O Colar do Sammy||Sim||1
 |-
 |056||The Door's Code||.||.||.
 |-
