@@ -317,7 +317,7 @@
 |-
 |01||Trash Days||Dia do Lixo||Sim||1
 |-
-|02||Moving Tiles||.||.||.
+|02||Moving Tiles||Soma de Quadrados||Sim||1
 |-
 |03||Wrong Clocks||.||.||.
 |-
