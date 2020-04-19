@@ -117,7 +117,7 @@
 |-
 |055||Sammy's Necklace||O Colar do Sammy||Sim||1
 |-
-|056||The Door's Code||.||.||.
+|056||The Door's Code||O Código da Porta||Sim||1
 |-
 |057||Smell the Roses||.||.||.
 |-
