@@ -24,15 +24,32 @@
 
 =Chás=
 
-1 - Cítrico Clássico
-2 - Fruta do Oásis
-3 - Névoa Doce
-4 - Raiz Vigorosa
-5 - Cereja Revigorante ou Reforço Apimentado
-6 - Fruta Amarga
-7 - Sonho Apimentado
-8 - Trevo Fresco
-9 - Misto/Mistura/Mescla/Mexido Radiante
-10 - Caiena Crepuscular
-11 - Flor de Cinzas ou Cinzas Florida
-12 - Elixir Laytônico
+{| class="wikitable"
+! Chá (UK)
+! Chá (BR)
+|-
+|Citrus Classic||Cítrico Clássico
+|-
+|Oasis Berry||Fruta do Oásis
+|-
+|Sugar Smoke||Névoa Doce
+|-
+|Root Remedy||Raiz Vigorosa
+|-
+|Cherry Boost||Cereja Revigorante
+|-
+|Bitter Fruit||Fruta Amarga
+|-
+|Dream Spice||Sonho Apimentado
+|-
+|Clover Quencher||Trevo Fresco
+|-
+|Radiance Blend||Mescla Radiante
+|-
+|Cayenne Twilight||Caiena Crepuscular
+|-
+|Cinder Flower||Flor de Cinzas
+|-
+|The Layton Elixir||Elixir Laytônico
+|-
+|}
