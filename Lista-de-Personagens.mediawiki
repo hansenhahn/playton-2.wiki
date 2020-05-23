@@ -11,7 +11,7 @@ the case I'll be happy to...<W>
 !******************************!
 </pre>
 
-A tag <nowiki><01:XXXXXXXX></nowiki> informa que um personagem irá falar. Na sequência, aparece a TagId desse personagem. No exemplo acima, 00000006 refere-se ao Inspetor Chelmey. As TagId com o respectivo personagem, podem ser consultadas na tabela abaixo.
+A tag <nowiki><01:XXXXXXXX></nowiki> informa que um personagem irá falar. Na sequência, aparece a TagId desse personagem. No exemplo acima, 00000006 refere-se ao Inspetor Chelmey. As TagId e o respectivo personagem podem ser consultadas na tabela abaixo.
 
 {| class="wikitable"
 ! TagID
