@@ -1,0 +1,15 @@
+
+
+{| class="wikitable"
+! Título UK
+! Título BR
+! Traduzido
+! Revisado
+|-
+|colspan="4"|Memórias do Layton
+|-
+| - ||Visitando o Dr. Schrader||Sim||1
+|-
+| - ||Um Cruzeiro Sobre Trilhos||Sim||0
+|-
+|}
