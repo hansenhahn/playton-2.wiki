@@ -119,13 +119,13 @@
 |-
 |056||The Door's Code||O Código da Porta||Sim||1
 |-
-|057||Smell the Roses||.||.||.
+|057||Smell the Roses||Cheire as Rosas 1||Sim||1
 |-
-|058||In the Tunnel||.||.||.
+|058||In the Tunnel||No Túnel||Sim||1
 |-
-|059||A Ticket to Where?||.||.||.
+|059||A Ticket to Where?||Um Bilhete para Onde?||Sim||1
 |-
-|060||Plaza Puzzle||.||.||.
+|060||Plaza Puzzle||O Enigma da Praça||Sim||1
 |-
 |061||Where's the Hotel||.||.||.
 |-
