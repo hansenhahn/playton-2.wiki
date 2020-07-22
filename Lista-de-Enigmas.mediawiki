@@ -127,17 +127,17 @@
 |-
 |060||Plaza Puzzle||O Enigma da Praça||Sim||1
 |-
-|061||Where's the Hotel||.||.||.
+|061||Where's the Hotel||Cadê o Hotel?||Sim||1
 |-
-|062||Smell the Roses Again||.||.||.
+|062||Smell the Roses Again||Cheire as Rosas 2||Sim||1
 |-
-|063||Numbered Cards||.||.||.
+|063||Numbered Cards||Cartas Numeradas||Sim||1
 |-
-|064||Stones in a Vase||.||.||.
+|064||Stones in a Vase||Pedras em um Vaso||Sim||1
 |-
-|065||The Ancient Map||.||.||.
+|065||The Ancient Map||O Mapa Antigo||Sim||1
 |-
-|066||The Locked Box||.||.||.
+|066||The Locked Box||A Caixa Trancada||Sim||1
 |-
 |067||Sammy's Work Week||.||.||.
 |-
