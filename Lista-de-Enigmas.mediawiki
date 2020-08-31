@@ -147,13 +147,13 @@
 |-
 |070||The Jeweled Necklace||O Colar de Joias||Sim||1
 |-
-|071||How Old Is She?||.||.||.
+|071||How Old Is She?||Quantos Anos Ela Tem?||Sim||1
 |-
-|072||Scrambled Photos||.||.||.
+|072||Scrambled Photos||Fotos Embaralhadas||Sim||1
 |-
-|073||Can Conundrum||.||.||.
+|073||Can Conundrum||O Mistério das Latas||Sim||1
 |-
-|074||PU||.||.||.
+|074||PU||Bloqueando o Cheiro||Sim||1
 |-
 |075||Candy for Five||.||.||.
 |-
