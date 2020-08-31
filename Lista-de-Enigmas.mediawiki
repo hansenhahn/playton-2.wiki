@@ -139,13 +139,13 @@
 |-
 |066||The Locked Box||A Caixa Trancada||Sim||1
 |-
-|067||Sammy's Work Week||.||.||.
+|067||Sammy's Work Week||A Escala do Sammy||Sim||1
 |-
-|068||Hat Trick||.||.||.
+|068||Hat Trick||Etiqueta de Chapéu||Sim||1
 |-
-|069||Copying the Menu||.||.||.
+|069||Copying the Menu||Copiando o Menu||Sim||1
 |-
-|070||The Jeweled Necklace||.||.||.
+|070||The Jeweled Necklace||O Colar de Joias||Sim||1
 |-
 |071||How Old Is She?||.||.||.
 |-
