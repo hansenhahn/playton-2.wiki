@@ -155,11 +155,11 @@
 |-
 |074||PU||Bloqueando o Cheiro||Sim||1
 |-
-|075||Candy for Five||.||.||.
+|075||Candy for Five||Doces para Cinco||Sim||1
 |-
-|076||Top of the Tower||.||.||.
+|076||Top of the Tower||Topo da Torre||Sim||1
 |-
-|077||Balancing Ornaments||.||.||.
+|077||Balancing Ornaments||Enfeites Balançantes||Sim||1
 |-
 |078||A Maze of Doors||.||.||.
 |-
