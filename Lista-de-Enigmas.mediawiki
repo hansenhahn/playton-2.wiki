@@ -161,9 +161,9 @@
 |-
 |077||Balancing Ornaments||Enfeites Balançantes||Sim||1
 |-
-|078||A Maze of Doors||.||.||.
+|078||A Maze of Doors||Labirinto de Portas||Sim||1
 |-
-|079||The Gear Switch||.||.||.
+|079||The Gear Switch||Mecanismo Intricado||Sim||1
 |-
 |080||The Elevator Switch||.||.||.
 |-
