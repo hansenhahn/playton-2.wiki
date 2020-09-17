@@ -193,11 +193,11 @@
 |-
 |093||How Old Am I?||Qual a Minha Idade?||Sim||1
 |-
-|094||The Mystery Cube||.||.||.
+|094||The Mystery Cube||Cubinhos Enigmáticos||Sim||1
 |-
-|095||Box of Books||.||.||.
+|095||Box of Books||Caixa de Livros||Sim||1
 |-
-|096||A Ghostly Puzzle||.||.||.
+|096||A Ghostly Puzzle||Um Enigma de Arrepiar||Sim||1
 |-
 |097||A Starry Sky||.||.||.
 |-
