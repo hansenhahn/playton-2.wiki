@@ -187,11 +187,11 @@
 |-
 |090||The Unusual Fountain||A Fonte Incomum||Sim||1
 |-
-|091||Sharing the Wealth||.||.||.
+|091||Sharing the Wealth||Repartindo a Riqueza||Sim||1
 |-
-|092||Precious Metals||.||.||.
+|092||Precious Metals||Metais Preciosos||Sim||1
 |-
-|093||How Old Am I?||.||.||.
+|093||How Old Am I?||Qual a Minha Idade?||Sim||1
 |-
 |094||The Mystery Cube||.||.||.
 |-
