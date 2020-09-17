@@ -199,17 +199,17 @@
 |-
 |096||A Ghostly Puzzle||Um Enigma de Arrepiar||Sim||1
 |-
-|097||A Starry Sky||.||.||.
+|097||A Starry Sky||Um Céu Estrelado||Sim||1
 |-
-|098||Jars and Cans 1||.||.||.
+|098||Jars and Cans 1||Frascos e Latas 1||Sim||1
 |-
-|099||Jars and Cans 2||.||.||.
+|099||Jars and Cans 2||Frascos e Latas 2||Sim||1
 |-
-|100||A Rickety Bridge||.||.||.
+|100||A Rickety Bridge||A Ponte Frágil||Sim||1
 |-
-|101||Disappearing Act 1||.||.||.
+|101||Disappearing Act 1||Resta Um 1||Sim||1
 |-
-|102||Disappearing Act 2||.||.||.
+|102||Disappearing Act 2||Resta Um 2||Sim||1
 |-
 |103||Disappearing Act 3||.||.||.
 |-
