@@ -165,13 +165,13 @@
 |-
 |079||The Gear Switch||Mecanismo Intricado||Sim||1
 |-
-|080||The Elevator Switch||.||.||.
+|080||The Elevator Switch||O Circuito do Elevador||Sim||1
 |-
-|081||The Old Safe||.||.||.
+|081||The Old Safe||O Cofre Antigo||Sim||1
 |-
-|082||Restarting the Lift||.||.||.
+|082||Restarting the Lift||Reiniciando o Elevador||Sim||1
 |-
-|083||Pancake Stacks 2||.||.||.
+|083||Pancake Stacks 2||Pilhas de Panquecas 2||Sim||1
 |-
 |084||Pancake Stacks 3||.||.||.
 |-
