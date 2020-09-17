@@ -173,13 +173,13 @@
 |-
 |083||Pancake Stacks 2||Pilhas de Panquecas 2||Sim||1
 |-
-|084||Pancake Stacks 3||.||.||.
+|084||Pancake Stacks 3||Pilhas de Panquecas 3||Sim||1
 |-
-|085||The Missing Shape||.||.||.
+|085||The Missing Shape||A Forma que Falta||Sim||1
 |-
-|086||Perplexing Figures||.||.||.
+|086||Perplexing Figures||Imagens Perplexas||Sim||1
 |-
-|087||Different Suits||.||.||.
+|087||Different Suits||Naipes Diferentes||Sim||1
 |-
 |088||The Frog's Path||.||.||.
 |-
