@@ -181,11 +181,11 @@
 |-
 |087||Different Suits||Naipes Diferentes||Sim||1
 |-
-|088||The Frog's Path||.||.||.
+|088||The Frog's Path||O Trajeto do Sapo||Sim||1
 |-
-|089||Flower Bed Fun||.||.||.
+|089||Flower Bed Fun||Canteiros de Flores||Sim||1
 |-
-|090||The Unusual Fountain||.||.||.
+|090||The Unusual Fountain||A Fonte Incomum||Sim||1
 |-
 |091||Sharing the Wealth||.||.||.
 |-
