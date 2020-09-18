@@ -217,15 +217,15 @@
 |-
 |105||Disappearing Act 5||Resta Um 5||Sim||1
 |-
-|106||The Knight's Tour 1||.||.||.
+|106||The Knight's Tour 1||O Problema do Cavalo 1||Sim||1
 |-
-|107||The Knight's Tour 2||.||.||.
+|107||The Knight's Tour 2||O Problema do Cavalo 2||Sim||1
 |-
-|108||The Knight's Tour 3||.||.||.
+|108||The Knight's Tour 3||O Problema do Cavalo 3||Sim||1
 |-
-|109||Walking the Dog||.||.||.
+|109||Walking the Dog||Passeando com o Cão||Sim||1
 |-
-|110||Chelmey's Route||.||.||.
+|110||Chelmey's Route||A Rota de Chelmey||Sim||1
 |-
 |111||How Many Turns?||.||.||.
 |-
