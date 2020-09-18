@@ -59,11 +59,11 @@
 |-
 |colspan="5"|nazo
 |-
-|jiten.plz.txt||50%||0||Tipo e Localização||Em andamento - DiegoHH
+|jiten.plz.txt||1000%||0||Tipo e Localização||DiegoHH
 |-
 |nazo1.plz.txt||100%||0||Enigmas||Traduzido por DiegoHH, Gamerulez, Magalicia, Solid One, Shagohod
 |-
-|nazo2.plz.txt||30%||0||Enigmas||Em andamento - Gamerulez, Marvin Dalkiri, Magalicia
+|nazo2.plz.txt||100%||0||Enigmas||Em andamento - Gamerulez, Marvin Dalkiri, Magalicia
 |-
 |nazo3.plz.txt||100%||0||Enigmas||Traduzido por Magalicia
 |-
@@ -75,11 +75,11 @@
 |-
 |txt.plz.txt||100%||0||?||Traduzido por DiegoHH e Solid One
 |-
-|txt2.plz.txt||70%||0||?||Em andamento - DiegoHH
+|txt2.plz.txt||100%||0||?||Traduzido por  DiegoHH
 |-
 |colspan="5"|rc
 |-
-|nz_lst.dlz.txt||22%||0||Título dos Enigmas||Em andamento - DiegoHH
+|nz_lst.dlz.txt||100%||0||Título dos Enigmas||Traduzido por  DiegoHH
 |-
 |ht_rcp.dlz.txt||100%||0||Descrição dos Chás||Traduzido por Solid One
 |-
@@ -89,10 +89,12 @@
 
 =Tradução das Imagens=
 
-* Sprites (ani) - 98% (faltam apenas parte dos textos do Luke)
-* Backgrounds (bg) - 99% (faltam os tutoriais dos minigames Hamster (Ok), Chá (Ok), Câmera (Ok) e Foto - necessário tirar um printscreen da tela do jogo para usar na edição)
+* Sprites (ani) - 100%
+* Backgrounds (bg) - 100%
 
 =Edição dos Enigmas=
+
+OBSOLETO
 
 Para facilitar a tradução dos enigmas, os três grandes arquivos (nazo1, nazo2, nazo3) foram divididos em um enigma por arquivo e disponibilizados no Google Drive.
 
