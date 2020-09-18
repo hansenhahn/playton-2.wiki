@@ -227,11 +227,11 @@
 |-
 |110||Chelmey's Route||A Rota de Chelmey||Sim||1
 |-
-|111||How Many Turns?||.||.||.
+|111||How Many Turns?||Quantas Viradas?||Sim||1
 |-
-|112||Turn On the Light||.||.||.
+|112||Turn On the Light||Ligue a Luz||Sim||1
 |-
-|113||A Stack of Dice||.||.||.
+|113||A Stack of Dice||Uma Pilha de Dados||Sim||1
 |-
 |114||Fair Compensation||.||.||.
 |-
