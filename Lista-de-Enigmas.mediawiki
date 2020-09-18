@@ -233,19 +233,19 @@
 |-
 |113||A Stack of Dice||Uma Pilha de Dados||Sim||1
 |-
-|114||Fair Compensation||.||.||.
+|114||Fair Compensation||Compensação Justa||Sim||1
 |-
-|115||Tricky Digits||.||.||.
+|115||Tricky Digits||Dígitos Difíceis||Sim||1
 |-
-|116||The Torn Photo||.||.||.
+|116||The Torn Photo||A Foto Rasgada||Sim||1
 |-
-|117||Three Couples||.||.||.
+|117||Three Couples||Três Casais||Sim||1
 |-
-|118||Garbage Disposal||.||.||.
+|118||Garbage Disposal||Tirando o Lixo 2||Sim||1
 |-
-|119||The Fake Coins||.||.||.
+|119||The Fake Coins||As Moedas Falsas||Sim||1
 |-
-|120||Tug of War||.||.||.
+|120||Tug of War||Cabo de Guerra||Sim||1
 |-
 |121||Light the Forest 1||.||.||.
 |-
