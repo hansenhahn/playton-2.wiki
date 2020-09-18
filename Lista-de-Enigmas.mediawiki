@@ -211,11 +211,11 @@
 |-
 |102||Disappearing Act 2||Resta Um 2||Sim||1
 |-
-|103||Disappearing Act 3||.||.||.
+|103||Disappearing Act 3||Resta Um 3||Sim||1
 |-
-|104||Disappearing Act 4||.||.||.
+|104||Disappearing Act 4||Resta Um 4||Sim||1
 |-
-|105||Disappearing Act 5||.||.||.
+|105||Disappearing Act 5||Resta Um 5||Sim||1
 |-
 |106||The Knight's Tour 1||.||.||.
 |-
