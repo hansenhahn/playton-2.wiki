@@ -247,21 +247,21 @@
 |-
 |120||Tug of War||Cabo de Guerra||Sim||1
 |-
-|121||Light the Forest 1||.||.||.
+|121||Light the Forest 1||Iluminando o Caminho 1||Sim||1
 |-
-|122||Light the Forest 2||.||.||.
+|122||Light the Forest 2||Iluminando o Caminho 1||Sim||2
 |-
-|123||Light the Forest 3||.||.||.
+|123||Light the Forest 3||Iluminando o Caminho 1||Sim||3
 |-
-|124||UFOs Spotted||.||.||.
+|124||UFOs Spotted||OVNIs Avistados!||Sim||1
 |-
-|125||Forest Mushrooms||.||.||.
+|125||Forest Mushrooms||Cogumelos na Floresta||Sim||1
 |-
-|126||Slippery Crossings 1||.||.||.
+|126||Slippery Crossings 1||Deslizando no Gelo 1||Sim||1
 |-
-|127||Slippery Crossings 2||.||.||.
+|127||Slippery Crossings 2||Deslizando no Gelo 2||Sim||1
 |-
-|128||Slippery Crossings 3||.||.||.
+|128||Slippery Crossings 3||Deslizando no Gelo 3||Sim||1
 |-
 |129||The Slobbish Mole||.||.||.
 |-
