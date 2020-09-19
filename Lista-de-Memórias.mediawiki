@@ -32,4 +32,16 @@
 |-
 | - ||As Memórias do Sr. Anderson||Sim||1
 |-
+| - ||Rumores de uma Cidade Fantasma||Sim||1
+|-
+| - ||A Filha do Sr. Anderson||Sim||1
+|-
+| - ||O Som da Meia-Noite||Sim||1
+|-
+| - ||Um Destino Desconhecido||Sim||1
+|-
+| - ||Em Busca de Hospedagem||Sim||1
+|-
+| - ||Explorando Folsense||Sim||1
+|-
 |}
