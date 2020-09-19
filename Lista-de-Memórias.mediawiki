@@ -68,4 +68,16 @@
 |-
 | - ||O Guardião Mal-Humorado||Sim||1
 |-
+| - ||O Lojista Malcheiroso||Sim||1
+|-
+| - ||Um Presente para o Guardião||Sim||1
+|-
+| - ||Um Encontro com Katia||Sim||1
+|-
+| - ||O Curador Ausente||Sim||1
+|-
+| - ||Uma Coincidência||Sim||1
+|-
+| - ||O Conteúdo da Fotografia||Sim||1
+|-
 |}
