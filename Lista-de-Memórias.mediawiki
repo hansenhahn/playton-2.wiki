@@ -56,14 +56,16 @@
 |-
 | - ||O Velho na Torre||Sim||1
 |-
-| - ||O Velho na Torre||Sim||1
+| - ||Fotografias Antigas||Sim||1
 |-
-| - ||O Velho na Torre||Sim||1
+| - ||De Volta ao Museu||Sim||1
 |-
-| - ||O Velho na Torre||Sim||1
+| - ||Uma Discussão na Fonte||Sim||1
 |-
-| - ||O Velho na Torre||Sim||1
+| - ||O Símbolo na Forma de Bode||Sim||1
 |-
-| - ||O Velho na Torre||Sim||1
+| - ||A Fotografia Perdida||Sim||1
+|-
+| - ||O Guardião Mal-Humorado||Sim||1
 |-
 |}
