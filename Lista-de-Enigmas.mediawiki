@@ -275,13 +275,13 @@
 |-
 |134||Steam Power||Poder do Vapor||Sim||1
 |-
-|135||The Magic Lock||.||.||.
+|135||The Magic Lock||A Tranca Mágica||Sim||1
 |-
-|136||The Hidden Door||.||.||.
+|136||The Hidden Door||A Porta Escondida||Sim||1
 |-
-|137||One True Sword||.||.||.
+|137||One True Sword||A Espada de Verdade||Sim||1
 |-
-|138||The Elysian Box||.||.||.
+|138||The Elysian Box||A Caixa Elísia||Sim||1
 |-
 |139||Coast to Coast||.||.||.
 |-
