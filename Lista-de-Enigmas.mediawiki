@@ -283,11 +283,11 @@
 |-
 |138||The Elysian Box||A Caixa Elísia||Sim||1
 |-
-|139||Coast to Coast||.||.||.
+|139||Coast to Coast||Costa a Costa||Sim||1
 |-
-|140||One Extra Block||.||.||.
+|140||One Extra Block||Um Bloco Extra||Sim||1
 |-
-|141||Disappearing Act 6||.||.||.
+|141||Disappearing Act 6||Resta Um 6||Sim||1
 |-
 |142||The Scholar's Life||.||.||.
 |-
