@@ -10,6 +10,14 @@
 |-
 | - ||Visitando o Dr. Schrader||Sim||1
 |-
-| - ||Um Cruzeiro Sobre Trilhos||Sim||0
+| - ||Um Cruzeiro Sobre Trilhos||Sim||1
+|-
+| - ||O Popular Vagão-Restaurante||Sim||1
+|-
+| - ||A Vista do Mirante||Sim||1
+|-
+| - ||Procurando pelo Tom||Sim||1
+|-
+| - ||Indo Atrás da Garota||Sim||1
 |-
 |}
