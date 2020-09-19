@@ -80,4 +80,16 @@
 |-
 | - ||O Conteúdo da Fotografia||Sim||1
 |-
+| - ||Reunião no Hotel||Sim||1
+|-
+| - ||Uma Revelação Inesperada||Sim||1
+|-
+| - ||Recuperando a Caixa Elísia||Sim||1
+|-
+| - ||Rumores de uma Grande Fortuna||Sim||1
+|-
+| - ||Abrindo a Caixa Elísia||Sim||1
+|-
+| - ||Finalmente, o Museu Herzen||Sim||1
+|-
 |}
