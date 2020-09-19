@@ -249,9 +249,9 @@
 |-
 |121||Light the Forest 1||Iluminando o Caminho 1||Sim||1
 |-
-|122||Light the Forest 2||Iluminando o Caminho 1||Sim||2
+|122||Light the Forest 2||Iluminando o Caminho 2||Sim||2
 |-
-|123||Light the Forest 3||Iluminando o Caminho 1||Sim||3
+|123||Light the Forest 3||Iluminando o Caminho 3||Sim||3
 |-
 |124||UFOs Spotted||OVNIs Avistados!||Sim||1
 |-
@@ -263,11 +263,11 @@
 |-
 |128||Slippery Crossings 3||Deslizando no Gelo 3||Sim||1
 |-
-|129||The Slobbish Mole||.||.||.
+|129||The Slobbish Mole||A Toupeira Desleixada||Sim||1
 |-
-|130||The Strange Painting||.||.||.
+|130||The Strange Painting||A Pintura Estranha||Sim||1
 |-
-|131||How to Escape?||.||.||.
+|131||How to Escape?||Como Fugir?||Sim||1
 |-
 |132||Sharing Paintings||.||.||.
 |-
