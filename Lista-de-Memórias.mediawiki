@@ -92,4 +92,16 @@
 |-
 | - ||Finalmente, o Museu Herzen||Sim||1
 |-
+| - ||Adentrando a Mina||Sim||1
+|-
+| - ||O Diário do Mineiro||Sim||1
+|-
+| - ||Em Direção ao Castelo Herzen||Sim||1
+|-
+| - ||Fantasmas da Floresta||Sim||1
+|-
+| - ||Uma Noite no Castelo Herzen||Sim||1
+|-
+| - ||Uma Situação Desastrosa||Sim||1
+|-
 |}
