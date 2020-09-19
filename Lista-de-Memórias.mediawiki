@@ -104,4 +104,16 @@
 |-
 | - ||Uma Situação Desastrosa||Sim||1
 |-
+| - ||Desamarrando as Cordas||Sim||1
+|-
+| - ||Nas Entranhas do Castelo||Sim||1
+|-
+| - ||Fugindo do Castelo Herzen||Sim||1
+|-
+| - ||Reunidos com Katia||Sim||1
+|-
+| - ||A Loucura de Anton||Sim||1
+|-
+| - ||Katia Revela a Verdade||Sim||1
+|-
 |}
