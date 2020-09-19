@@ -269,11 +269,11 @@
 |-
 |131||How to Escape?||Como Fugir?||Sim||1
 |-
-|132||Sharing Paintings||.||.||.
+|132||Sharing Paintings||Dividindo Pinturas||Sim||1
 |-
-|133||Grab the Key||.||.||.
+|133||Grab the Key||Pegue a Chave||Sim||1
 |-
-|134||Steam Power||.||.||.
+|134||Steam Power||Poder do Vapor||Sim||1
 |-
 |135||The Magic Lock||.||.||.
 |-
