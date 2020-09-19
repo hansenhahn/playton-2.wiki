@@ -44,4 +44,16 @@
 |-
 | - ||Explorando Folsense||Sim||1
 |-
+| - ||O Que Busca um Milionário||Sim||1
+|-
+| - ||O Livro Fechado||Sim||1
+|-
+| - ||O Retorno do Inspetor||Sim||1
+|-
+| - ||Visitando o Museu Herzen||Sim||1
+|-
+| - ||O Portão do Museu||Sim||1
+|-
+| - ||O Velho na Torre||Sim||1
+|-
 |}
