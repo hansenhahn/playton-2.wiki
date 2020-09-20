@@ -307,11 +307,11 @@
 |-
 |150||The Knight's Tour 4||O Problema do Cavalo 4||Sim||1
 |-
-|151||Colin's Score||.||.||.
+|151||Colin's Score||A Pontuação de John||Sim||1
 |-
-|152||The Card Tournment||.||.||.
+|152||The Card Tournment||O Torneio de Cartas||Sim||1
 |-
-|153||The Diabolical Box||.||.||.
+|153||The Diabolical Box||A Caixa de Pandora||Sim||1
 |-
 |colspan="5"|Enigmas Semanais
 |-
