@@ -301,11 +301,11 @@
 |-
 |147||Sliding Labyrinth||Labirinto Deslizante||Sim||1
 |-
-|148||Eight Cards||.||.||.
+|148||Eight Cards||Oito Cartas||Sim||1
 |-
-|149||Number Cycle||.||.||.
+|149||Number Cycle||Ciclo Numérico||Sim||1
 |-
-|150||The Knight's Tour 4||.||.||.
+|150||The Knight's Tour 4||O Problema do Cavalo 4||Sim||1
 |-
 |151||Colin's Score||.||.||.
 |-
