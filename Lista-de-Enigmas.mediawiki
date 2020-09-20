@@ -295,11 +295,11 @@
 |-
 |144||Super Pancakes||Super Panquecas||Sim||1
 |-
-|145||500 Pearls||.||.||.
+|145||500 Pearls||500 Pérolas||Sim||1
 |-
-|146||Angles in a Box||.||.||.
+|146||Angles in a Box||Ângulos numa Caixa||Sim||1
 |-
-|147||Sliding Labyrinth||.||.||.
+|147||Sliding Labyrinth||Labirinto Deslizante||Sim||1
 |-
 |148||Eight Cards||.||.||.
 |-
