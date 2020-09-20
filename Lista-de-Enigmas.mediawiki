@@ -289,11 +289,11 @@
 |-
 |141||Disappearing Act 6||Resta Um 6||Sim||1
 |-
-|142||The Scholar's Life||.||.||.
+|142||The Scholar's Life||A Vida de um Erudito||Sim||1
 |-
-|143||Letter Calculations||.||.||.
+|143||Letter Calculations||Cálculos Alfabéticos||Sim||1
 |-
-|144||Super Pancakes||.||.||.
+|144||Super Pancakes||Super Panquecas||Sim||1
 |-
 |145||500 Pearls||.||.||.
 |-
