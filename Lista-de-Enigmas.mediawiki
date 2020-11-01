@@ -319,11 +319,11 @@
 |-
 |02||Moving Tiles||Soma de Quadrados||Sim||1
 |-
-|03||Wrong Clocks||.||.||.
+|03||Wrong Clocks||Relógios Errados||Sim||1
 |-
-|04||Cut and Splice||.||.||.
+|04||Cut and Splice||Corte e Cole||Sim||1
 |-
-|05||A Wall of Dice||.||.||.
+|05||A Wall of Dice||Dados Empilhados||Sim||1
 |-
 |06||Paper and Scissors||.||.||.
 |-
