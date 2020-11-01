@@ -325,11 +325,11 @@
 |-
 |05||A Wall of Dice||Dados Empilhados||Sim||1
 |-
-|06||Paper and Scissors||.||.||.
+|06||Paper and Scissors||Papel e Tesoura||Sim||1
 |-
-|07||AB+B=BA||.||.||.
+|07||AB+B=BA||AB+B=BA||Sim||1
 |-
-|08||What Number?||.||.||.
+|08||What Number?||Qual é o Número||Sim||1
 |-
 |09||Mouse Escape||.||.||.
 |-
