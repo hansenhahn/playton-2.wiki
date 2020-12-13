@@ -331,15 +331,15 @@
 |-
 |08||What Number?||Qual é o Número||Sim||1
 |-
-|09||Mouse Escape||.||.||.
+|09||Mouse Escape||A Fuga do Rato!||.||.
 |-
-|10||Different Chickens||.||.||.
+|10||Different Chickens||Galinhas Diferentes||.||.
 |-
-|11||Territory War||.||.||.
+|11||Territory War||Guerra de Territórios||.||.
 |-
-|12||A Sure Win||.||.||.
+|12||A Sure Win||Uma Vitória Garantida||.||.
 |-
-|13||The Mobius Puzzle||.||.||.
+|13||The Mobius Puzzle||O Enigma de Moebius||.||.
 |-
 |14||Too Many Bridges||.||.||.
 |-
